@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizational Design Throughout Time</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        header, footer { background: #f1f1f1; padding: 10px; text-align: center; }
+        nav { margin: 10px 0; }
+        .tab { display: inline-block; margin: 0 10px; padding: 10px; background: #e7e7e7; cursor: pointer; }
+        .content { display: none; margin: 20px; }
+        .active { display: block; }
+    </style>
+    <script>
+        function showContent(tabId) {
+            var contents = document.querySelectorAll('.content');
+            contents.forEach(content => content.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+        }
+        window.onload = function() { showContent('concepts'); };
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Organizational Design Throughout Time</h1>
+        <nav>
+            <div class="tab" onclick="showContent('concepts')">Concepts</div>
+            <div class="tab" onclick="showContent('characteristics')">Characteristics</div>
+            <div class="tab" onclick="showContent('structures')">Structures</div>
+            <div class="tab" onclick="showContent('composition')">Composition</div>
+            <div class="tab" onclick="showContent('operation')">Operation</div>
+            <div class="tab" onclick="showContent('proscons')">Pros and Cons</div>
+            <div class="tab" onclick="showContent('comparative')">Comparative Table</div>
+        </nav>
+    </header>
+
+    <section id="content">
+        <div id="concepts" class="content">
+            <h2>Concepts</h2>
+            <p>Organizational design refers to the process of aligning an organization's structure with its mission and goals. It includes designing roles, responsibilities, and workflows to maximize efficiency and effectiveness.</p>
+        </div>
+        <div id="characteristics" class="content">
+            <h2>Characteristics</h2>
+            <ul>
+                <li>Clarity of purpose</li>
+                <li>Clarity of roles and responsibilities</li>
+                <li>Flexibility</li>
+                <li>Shared values and culture</li>
+                <li>Effective communication</li>
+            </ul>
+        </div>
+        <div id="structures" class="content">
+            <h2>Structures</h2>
+            <p>Organizations can be structured in various ways, including:
+              <ul>
+                  <li>Hierarchical</li>
+                  <li>Flat</li>
+                  <li>Matrix</li>
+                  <li>Networked</li>
+              </ul>
+            </p>
+        </div>
+        <div id="composition" class="content">
+            <h2>Composition</h2>
+            <p>Organizational composition refers to the makeup of the organization in terms of its teams, departments, and the balance between efficiency and innovation.</p>
+        </div>
+        <div id="operation" class="content">
+            <h2>Operation</h2>
+            <p>Operational design involves how the organizational structure influences the daily operations and processes.</p>
+        </div>
+        <div id="proscons" class="content">
+            <h2>Pros and Cons</h2>
+            <h3>Pros:</h3>
+            <ul>
+                <li>Enhanced efficiency</li>
+                <li>Clear roles and responsibilities</li>
+                <li>Better decision-making</li>
+            </ul>
+            <h3>Cons:</h3>
+            <ul>
+                <li>Can become rigid</li>
+                <li>May stifle creativity</li>
+                <li>Requires continuous management</li>
+            </ul>
+        </div>
+        <div id="comparative" class="content">
+            <h2>Comparative Table</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Structure</th>
+                        <th>Advantages</th>
+                        <th>Disadvantages</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Hierarchical</td>
+                        <td>Clear authority</td>
+                        <td>Slow decision-making</td>
+                    </tr>
+                    <tr>
+                        <td>Flat</td>
+                        <td>Faster communication</td>
+                        <td>Role confusion</td>
+                    </tr>
+                    <tr>
+                        <td>Matrix</td>
+                        <td>Flexible resource allocation</td>
+                        <td>Conflicting priorities</td>
+                    </tr>
+                    <tr>
+                        <td>Networked</td>
+                        <td>Access to diverse talents</td>
+                        <td>Dependency risks</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Racio08</p>
+    </footer>
+</body>
+</html>
